@@ -7,14 +7,14 @@ graph LR
 
   %% ---- Sources (raw files) ----
   subgraph Sources
-    O["olist_orders_dataset.csv"]
-    OI["olist_order_items_dataset.csv"]
-    C["olist_customers_dataset.csv"]
-    P["olist_products_dataset.csv"]
-    S["olist_sellers_dataset.csv"]
-    PM["olist_order_payments_dataset.csv"]
-    R["olist_order_reviews_dataset.csv"]
-    G["olist_geolocation_dataset.csv"]
+    O["orders_dataset.csv"]
+    OI["order_items_dataset.csv"]
+    C["customers_dataset.csv"]
+    P["products_dataset.csv"]
+    S["sellers_dataset.csv"]
+    PM["order_payments_dataset.csv"]
+    R["order_reviews_dataset.csv"]
+    G["geolocation_dataset.csv"]
     T["product_category_name_translation.csv"]
   end
 
