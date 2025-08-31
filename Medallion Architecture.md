@@ -2,7 +2,7 @@
 
 # Medallion Architecture
 
-```Mermaid
+```mermaid
 graph LR
 
   %% ---- Sources (raw files) ----

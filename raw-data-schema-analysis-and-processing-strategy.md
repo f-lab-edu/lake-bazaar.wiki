@@ -150,7 +150,7 @@ Bronze 표준 경로(Parquet+Snappy)
 
 
 # Star Schema 정의
-```Mermaid
+```mermaid
 graph LR
   F["fact_order_item"]
 
