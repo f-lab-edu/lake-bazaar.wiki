@@ -146,3 +146,35 @@ Bronze 표준 경로(Parquet+Snappy)
 - 타입 파싱(날짜/숫자) 성공 확인
 - 음수/형식 불량값 필터
 - CSV 파싱 오류(행/컬럼 불일치) → bronze/quarantine/
+
+
+
+# Star Schema 정의
+```Mermaid
+graph LR
+  F["fact_order_item"]
+
+  DC["dim_customer"]
+
+  DP["dim_product<br/>"]
+
+  DS["dim_seller"]
+
+  DD["dim_date"]
+
+  FP["fact_payment"]
+
+  DPT["dim_payment_type"]
+
+  FR["fact_review"]
+
+  DC -- customer --> F
+  DP -- product --> F
+  DS -- seller --> F
+  DD -- order_date --> F
+  DD -- delivery_date --> F
+
+  F -- order --> FP
+  DPT -- type --> FP
+  F -- order --> FR
+```
